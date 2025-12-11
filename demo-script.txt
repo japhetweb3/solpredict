@@ -1,0 +1,14 @@
+Hi — I'm Japhet. This is SolPredict, an on-chain Solana price prediction dApp built for Indie.fun.
+
+(Show UI)
+I connect Phantom on Devnet. (Click Connect → sign)
+
+The app shows live SOL price in USD. (show sol price updating)
+
+I check my SOL balance. (click Check Balance)
+
+Now I predict — I click "Moon" to predict price up, sign the transaction. The app sends a small on-chain memo.
+
+After confirmation, I click "Load Recent" to view recent predictions stored on-chain — you can see the signature, timestamp, and wallet snippet.
+
+SolPredict demonstrates a quick social on-chain use case using Memo program — perfect for lightweight Solana dApps. Thanks!

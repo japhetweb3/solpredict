@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SolPredict — On-Chain Solana Price Prediction</title>
+  <meta name="description" content="SolPredict — connect Phantom, see live SOL price, predict Moon or Down. Predictions stored on-chain (Memo program).">
+  <link rel="stylesheet" href="style.css" />
+  <!-- Solana web3 IIFE -->
+  <script src="https://unpkg.com/@solana/web3.js@1.76.0/lib/index.iife.js"></script>
+</head>
+<body>
+  <main class="page">
+    <header class="topbar">
+      <div class="brand">SolPredict</div>
+      <div class="by">by Japhet</div>
+    </header>
+
+    <section class="card hero">
+      <div class="hero-left">
+        <h1>Predict whether SOL will <span class="accent">Moon</span> or go <span class="accent alt">Down</span></h1>
+        <p class="lead">Connect Phantom (devnet), view live SOL price, make an on-chain prediction (Memo program), and browse recent predictions.</p>
+
+        <div class="controls">
+          <button id="connectBtn" class="btn primary">Connect Phantom</button>
+          <div class="wallet" id="walletLabel">Not connected</div>
+        </div>
+
+        <div class="stat-row">
+          <div class="stat">
+            <div class="stat-title">SOL Price (USD)</div>
+            <div id="solPrice" class="stat-value">Loading...</div>
+          </div>
+
+          <div class="stat">
+            <div class="stat-title">Your Balance</div>
+            <div id="balanceDisplay" class="stat-value">-</div>
+            <button id="balBtn" class="btn small">Check Balance</button>
+          </div>
+        </div>
+
+        <div class="predict-actions">
+          <button id="moonBtn" class="btn moon">🌙 Predict Moon</button>
+          <button id="downBtn" class="btn down">⬇ Predict Down</button>
+        </div>
+
+        <p id="txStatus" class="status">Ready</p>
+      </div>
+
+      <aside class="hero-right">
+        <h3>How it works</h3>
+        <ol>
+          <li>Connect Phantom (Devnet)</li>
+          <li>Click Moon or Down to send a short on-chain memo</li>
+          <li>Load recent predictions to view on-chain results</li>
+        </ol>
+        <a class="btn outline" href="https://docs.solana.com/" target="_blank" rel="noopener">Learn Solana</a>
+      </aside>
+    </section>
+
+    <section class="card history">
+      <div class="history-top">
+        <h2>Recent Predictions</h2>
+        <div>
+          <button id="loadBtn" class="btn small green">Load Recent</button>
+        </div>
+      </div>
+      <ul id="predList" class="pred-list"></ul>
+      <p class="hint">All predictions are stored on-chain with the Memo program (Devnet).</p>
+    </section>
+
+    <footer class="footer">
+      <div>© Japhet — SolPredict</div>
+      <div class="links"><a href="https://github.com/Japhetweb3" target="_blank">GitHub</a> • <a href="#" id="indieLink">Indie.fun (submit)</a></div>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+Project name: SolPredict — On-Chain Solana Price Prediction dApp
+
+Short description:
+SolPredict is a simple, elegant Solana dApp that lets users connect Phantom (Devnet), view live SOL price, and make on-chain predictions (Moon or Down). Predictions are recorded on-chain using the Memo program and displayed in the UI.
+
+What it does:
+- Connects to Phantom (Devnet)
+- Shows live SOL price (CoinGecko)
+- Lets users predict "Moon" (price up) or "Down" (price down) with a single click
+- Saves predictions on-chain as memo transactions
+- Loads and shows recent predictions (signature, time, wallet snippet)
+
+Why it’s cool:
+- Demonstrates a clean real use of Solana: quick on-chain social actions (predictions)
+- No custom contract required — uses Memo program to keep submission simple and verifiable
+- Lightweight, mobile friendly, and easy to demo
+
+Links:
+- Live demo: (paste your deployed URL)
+- GitHub: (paste your repo URL)
+- Video demo: (paste recording link)
+
+Thanks — Japhet (SolPredict)
